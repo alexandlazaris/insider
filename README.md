@@ -8,7 +8,7 @@ https://osquery.io/ - treats your operating system as a sql database
 - [Example commands](#example-commands)
   - [users](#users)
   - [cpu\_info](#cpu_info)
-  - [fan\_speeds\_sensors](#fan_speeds_sensors)
+  - [fan\_speed\_sensors](#fan_speed_sensors)
   - [homebrew\_packages](#homebrew_packages)
 - [Interactive json viewers used](#interactive-json-viewers-used)
 
@@ -17,7 +17,7 @@ https://osquery.io/ - treats your operating system as a sql database
 
 Installed for Mac as first run and start interactive cli using `osqueryi`.
 
-If you're looking to extract and read deep system or network information using direct SQL, this is a handy tool. The documenation is clear and the cli is simple enough to use. 
+If you're looking to extract and read deep system or network information using direct SQL, this is a handy tool. The documentation is clear and the cli is simple enough to use. 
 
 I wouldn't use this as my day to day task to get homebrew packages (instead of `brew list` for example) or reading logged in user accounts. 
 
@@ -61,7 +61,7 @@ osqueryi --json_pretty "SELECT * FROM cpu_info;"
 ]
 ```
 
-### fan_speeds_sensors
+### fan_speed_sensors
 
 ```
 osqueryi --json_pretty "SELECT * FROM fan_speed_sensors;"
