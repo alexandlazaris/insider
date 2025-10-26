@@ -1,5 +1,3 @@
-# insider
-
 https://osquery.io/ - treats your operating system as a sql database
 
 
